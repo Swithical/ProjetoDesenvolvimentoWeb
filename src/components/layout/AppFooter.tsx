@@ -11,7 +11,7 @@ function AppFooter() {
       }}
     >
       <Container>
-        <p>© 2026 - Projeto Benchmark</p>
+        <p>© 2026</p>
       </Container>
     </footer>
   );

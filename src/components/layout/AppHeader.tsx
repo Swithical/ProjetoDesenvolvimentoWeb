@@ -10,7 +10,7 @@ function AppHeader() {
       }}
     >
       <Container>
-        <h1>Human Benchmark Clone</h1>
+        <h1>Human Benchmark Teste</h1>
       </Container>
     </header>
   );
