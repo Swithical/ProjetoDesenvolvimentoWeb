@@ -1,0 +1,23 @@
+.card { background: var(--bg-surface); 
+  border: 1px solid var(--border); 
+  border-radius: var(--radius-lg); 
+  padding: 20px 24px; display: flex; 
+  flex-direction: column; gap: 8px; 
+  transition: border-color var(--transition); 
+}
+.card:hover { border-color: var(--text-muted); }
+
+.highlight { border-color: var(--border-accent); 
+  background: var(--accent-glow); 
+}
+.highlight:hover { border-color: var(--accent); }
+
+.label { font-family: var(--font-mono); font-size: .7rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: .1em; }
+
+.valueRow { display: flex; align-items: baseline; gap: 6px; }
+
+.value { font-family: var(--font-mono); font-size: 2rem; font-weight: 700; color: var(--text-primary); line-height: 1; }
+
+.highlight .value { color: var(--accent); }
+
+.unit { font-family: var(--font-mono); font-size: .85rem; color: var(--text-secondary); }

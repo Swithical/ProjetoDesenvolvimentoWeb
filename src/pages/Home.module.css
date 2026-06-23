@@ -1,0 +1,12 @@
+.cardTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ms-text);
+  margin-bottom: 8px;
+}
+
+.cardDescription {
+  font-size: 14px;
+  color: var(--ms-muted);
+  line-height: 1.6;
+}

@@ -1,0 +1,11 @@
+.svg {
+  display: block;
+  overflow: visible;
+}
+
+.empty {
+  font-family: var(--font-mono);
+  font-size: .68rem;
+  color: var(--text-muted);
+  font-style: italic;
+}

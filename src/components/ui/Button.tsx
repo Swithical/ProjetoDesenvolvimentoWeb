@@ -1,50 +1,38 @@
-import type { ReactNode, CSSProperties } from "react";
-import { tokens } from "../../styles/tokens";
+import type { ReactNode, MouseEventHandler } from 'react'
+import styles from './Button.module.css'
 
-type ButtonVariant = "primary" | "ghost";
+type Variant = 'primary' | 'ghost' | 'danger'
+type Size    = 'sm' | 'md' | 'lg'
 
 interface ButtonProps {
-  children: ReactNode;
-  onClick?: () => void;
-  variant?: ButtonVariant;
-  style?: CSSProperties;
+  children:   ReactNode
+  variant?:   Variant
+  size?:      Size
+  disabled?:  boolean
+  fullWidth?: boolean
+  onClick?:   MouseEventHandler<HTMLButtonElement>
+  type?:      'button' | 'submit' | 'reset'
 }
 
-const variantStyles: Record<ButtonVariant, CSSProperties> = {
-  primary: {
-    background: tokens.colors.accent,
-    color: "#111",
-    border: `1px solid ${tokens.colors.accent}`,
-  },
-  ghost: {
-    background: "transparent",
-    color: tokens.colors.textPrimary,
-    border: `1px solid ${tokens.colors.border}`,
-  },
-};
+export default function Button({
+  children,
+  variant   = 'primary',
+  size      = 'md',
+  disabled  = false,
+  fullWidth = false,
+  onClick,
+  type      = 'button',
+}: ButtonProps) {
+  const cls = [
+    styles.btn,
+    styles[variant],
+    styles[size],
+    fullWidth ? styles.fullWidth : '',
+  ].join(' ')
 
-function Button({ children, onClick, variant = "ghost", style }: ButtonProps) {
   return (
-    <button
-      onClick={onClick}
-      style={{
-        fontFamily: tokens.font.family,
-        fontSize: tokens.font.size.sm,
-        letterSpacing: "0.08em",
-        textTransform: "uppercase",
-        padding: "10px 28px",
-        borderRadius: tokens.radius.md,
-        cursor: "pointer",
-        transition: "opacity 0.15s",
-        ...variantStyles[variant],
-        ...style,
-      }}
-      onMouseEnter={(e) => (e.currentTarget.style.opacity = "0.8")}
-      onMouseLeave={(e) => (e.currentTarget.style.opacity = "1")}
-    >
+    <button type={type} className={cls} disabled={disabled} onClick={onClick}>
       {children}
     </button>
-  );
+  )
 }
-
-export default Button;

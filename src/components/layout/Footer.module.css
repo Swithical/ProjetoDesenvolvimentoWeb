@@ -1,0 +1,5 @@
+.footer { border-top: 1px solid var(--border); margin-top: auto; }
+.inner { max-width: 1100px; margin: 0 auto; padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; }
+.text { font-family: var(--font-mono); font-size: .75rem; color: var(--text-muted); }
+.accent { color: var(--accent); }
+.tech { font-family: var(--font-mono); font-size: .7rem; color: var(--text-muted); letter-spacing: .06em; }

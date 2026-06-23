@@ -1,0 +1,21 @@
+.wrapper { max-width: 700px; margin: 0 auto; padding: 40px 24px 64px; display: flex; flex-direction: column; gap: 20px; }
+.arena { height: 320px; border-radius: 14px; border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; cursor: pointer; user-select: none; transition: background-color .1s ease, border-color .1s ease; outline: none; }
+.arena:focus-visible { box-shadow: 0 0 0 3px var(--accent-glow); }
+.arena_idle    { background: var(--bg-surface); }
+.arena_waiting { background: #2a0a0a; border-color: #4a1a1a; }
+.arena_go      { background: #0a2a0a; border-color: var(--border-accent); }
+.arena_toosoon { background: #2a1a00; border-color: #5a3a00; }
+.arena_result  { background: var(--bg-surface); border-color: var(--border-accent); }
+.center { display: flex; flex-direction: column; align-items: center; gap: 16px; pointer-events: none; }
+.instruction { font-family: var(--font-mono); font-size: 1rem; color: var(--text-secondary); text-align: center; }
+.greenWord   { color: var(--accent); }
+.waitLabel   { font-family: var(--font-mono); font-size: 1.6rem; font-weight: 700; color: #ff6b6b; }
+.goLabel     { font-family: var(--font-mono); font-size: 2.8rem; font-weight: 800; color: var(--accent); animation: pop .3s ease-out; }
+.tooSoonLabel{ font-family: var(--font-mono); font-size: 1.6rem; font-weight: 700; color: #ffaa33; }
+.resultLabel { font-family: var(--font-mono); font-size: 3rem; font-weight: 800; color: var(--text-primary); line-height: 1; }
+.unit        { font-size: 1.2rem; font-weight: 400; color: var(--text-secondary); }
+.hint        { font-family: var(--font-mono); font-size: .75rem; color: var(--text-muted); }
+@keyframes pop { 0% { transform: scale(.7); opacity: 0; } 60% { transform: scale(1.1); } 100% { transform: scale(1); opacity: 1; } }
+.stats   { display: grid; grid-template-columns: repeat(4,1fr); gap: 10px; }
+.actions { display: flex; align-items: center; gap: 10px; }
+@media (max-width: 560px) { .stats { grid-template-columns: repeat(2,1fr); } .arena { height: 240px; } .goLabel { font-size: 2rem; } .resultLabel { font-size: 2.2rem; } }

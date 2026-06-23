@@ -1,0 +1,26 @@
+.card { background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 24px; text-align: left; width: 100%; cursor: pointer; transition: border-color var(--transition), background var(--transition), transform var(--transition), box-shadow var(--transition); display: flex; flex-direction: column; gap: 10px; }
+
+.card:hover { border-color: var(--border-accent); background: var(--bg-raised); transform: translateY(-2px); box-shadow: 0 8px 32px rgba(0,0,0,.4), 0 0 0 1px var(--border-accent); }
+
+.card:active { transform: translateY(0); }
+
+.header { display: flex; align-items: center; justify-content: space-between; }
+
+.icon { font-size: 1.5rem; line-height: 1; }
+
+.category { font-family: var(--font-mono); font-size: .65rem; color: var(--accent); text-transform: uppercase; letter-spacing: .12em; background: var(--accent-glow); border: 1px solid var(--border-accent); padding: 3px 8px; border-radius: var(--radius-sm); }
+.title { font-family: var(--font-mono); font-size: 1.05rem; font-weight: 700; color: var(--text-primary); line-height: 1.2; }
+
+.description { font-size: .85rem; color: var(--text-secondary); line-height: 1.5; flex: 1; }
+
+.score { display: flex; align-items: baseline; gap: 8px; padding-top: 4px; border-top: 1px solid var(--border); margin-top: 4px; }
+
+.scoreLabel { font-family: var(--font-mono); font-size: .65rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: .08em; }
+
+.scoreValue { font-family: var(--font-mono); font-size: .9rem; font-weight: 700; color: var(--accent); }
+
+.scoreUnit { font-weight: 400; color: var(--text-secondary); }
+
+.cta { font-family: var(--font-mono); font-size: .75rem; color: var(--text-muted); transition: color var(--transition); margin-top: 4px; }
+
+.card:hover .cta { color: var(--accent); }
